@@ -1,0 +1,5 @@
+build/
+*.pgm
+*.png
+__pycache__/
+.vscode/
