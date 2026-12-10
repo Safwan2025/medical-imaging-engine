@@ -4,6 +4,8 @@ A modern C++20 learning and portfolio project exploring a deterministic, bounded
 
 **Educational engineering prototype only. Not a medical device. No real patient data, diagnosis or clinical use.** AI-assisted implementation; native build/test status must be checked in Actions.
 
+**[Launch interactive browser demo](https://safwan-medical-imaging-engine-scriptsocean1-8042s-projects.vercel.app)** (JavaScript simulation; native code is built separately.)
+
 ## What it demonstrates
 - RAII and contiguous frame ownership, defensive dimension and buffer checks.
 - Deterministic synthetic frame source, contrast/brightness saturation, 3×3 blur, grayscale PGM export.
